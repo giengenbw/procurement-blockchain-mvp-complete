@@ -1,0 +1,1 @@
+{"env":{"node":true,"mocha":true},"parser":"@typescript-eslint/parser","plugins":["@typescript-eslint"],"extends":["eslint:recommended","plugin:@typescript-eslint/recommended"],"ignorePatterns":["typechain-types","artifacts","cache"]}

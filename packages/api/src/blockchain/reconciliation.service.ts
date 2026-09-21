@@ -1,0 +1,1 @@
+import {Injectable,Logger} from "@nestjs/common";import {Cron} from "@nestjs/schedule";@Injectable()export class ReconciliationService{private log=new Logger(ReconciliationService.name);@Cron("0 2 * * *")async reconcile(){this.log.log("Daily reconciliation hook: compare chain getters with database projections and create incidents for mismatches")}}

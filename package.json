@@ -1,0 +1,5 @@
+{
+  "name":"procurement-blockchain-mvp","private":true,"workspaces":["packages/*"],
+  "scripts":{"install:all":"npm install","dev:api":"npm -w @procurement/api run start:dev","dev:web":"npm -w @procurement/web run dev","contracts:compile":"npm -w procurement-contracts run compile","contracts:test":"npm -w procurement-contracts test","contracts:coverage":"npm -w procurement-contracts run coverage","db:generate":"npm -w @procurement/api run prisma:generate","db:migrate":"npm -w @procurement/api run prisma:migrate","build":"npm run contracts:compile && npm -w @procurement/api run build && npm -w @procurement/web run build"},
+  "engines":{"node":">=20.19"}
+}

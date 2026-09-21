@@ -1,0 +1,2 @@
+import {ethers} from "hardhat";import deployment from "../deployments/localhost.json";
+async function main(){const roleName=process.env.ROLE_NAME;const account=process.env.ROLE_ACCOUNT;if(!roleName||!account) throw new Error("Set ROLE_NAME and ROLE_ACCOUNT");const access=await ethers.getContractAt("ProcurementAccessControl",deployment.access);const role=await (access as any)[roleName]();await (await access.grantRole(role,account)).wait();console.log(`Granted ${roleName} to ${account}`);}main().catch(e=>{console.error(e);process.exitCode=1});
