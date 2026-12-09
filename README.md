@@ -1,6 +1,24 @@
-# Procurement Blockchain MVP
+<p align="center">
+  <img src="assets/logo.png" alt="Procurement Blockchain MVP" width="128" />
+</p>
 
-Prototype of an enterprise purchasing record: PostgreSQL holds the business data, and EVM contracts store roles, state, amounts, and file hashes.
+<h1 align="center">Procurement Blockchain MVP</h1>
+
+<p align="center">Prototype of an enterprise purchasing record: PostgreSQL holds the business data, and EVM contracts store roles, state, amounts, and file hashes.</p>
+
+<p align="center">
+  <a href="#readme-en"><img alt="English" src="https://img.shields.io/badge/English-EN-0F766E?style=for-the-badge" /></a>
+  <a href="#readme-de"><img alt="Deutsch" src="https://img.shields.io/badge/Deutsch-DE-0F766E?style=for-the-badge" /></a>
+  <a href="#readme-zh"><img alt="中文" src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-ZH-0F766E?style=for-the-badge" /></a>
+</p>
+
+<p align="center">
+  <img alt="Solidity" src="https://img.shields.io/badge/Solidity-0.8.24-363636?style=flat-square&logo=solidity&logoColor=white" />
+  <img alt="version" src="https://img.shields.io/badge/version-mvp-0F172A?style=flat-square" />
+  <img alt="status" src="https://img.shields.io/badge/status-prototype-0369A1?style=flat-square" />
+</p>
+
+<a id="readme-en"></a>
 
 ## English
 
@@ -81,6 +99,8 @@ The local demonstration login is written in `docs/11-local-run.md` and is prefil
 - The security note lists formal audit, coverage targets, multi-party admin control, and adapter review as unmet production gates.
 - This repository has no `LICENSE` file. OpenZeppelin and other dependencies keep their own licenses.
 
+<a id="readme-de"></a>
+
 ## Deutsch
 
 ### Überblick
@@ -159,6 +179,8 @@ Die lokale Demonstrationsanmeldung steht in `docs/11-local-run.md` und ist im An
 - Beträge auf der Chain sind ganzzahlige Kleinsteinheiten. Dateiinhalte bleiben außerhalb der Chain; gespeichert wird nur ein Hash.
 - Die Sicherheitsnotiz nennt formales Audit, Überdeckungsziele, mehrseitige Verwaltung und Adapterprüfung als noch offene Produktivkriterien.
 - Dieses Repository enthält keine `LICENSE`-Datei. OpenZeppelin und andere Abhängigkeiten behalten ihre eigenen Lizenzen.
+
+<a id="readme-zh"></a>
 
 ## 中文
 
